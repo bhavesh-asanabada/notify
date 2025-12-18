@@ -1,0 +1,10 @@
+Django==4.2.27
+twilio==9.3.7
+google-auth==2.36.0
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+google-api-python-client==2.154.0
+phonenumbers==8.13.50
+celery==5.4.0
+redis==5.2.0
+django-environ==0.11.2
